@@ -4,5 +4,5 @@
 - Issues specific to sub projects should be submitted to GitHub Issues of corresponding projects.
 - Issues related to the deployment (such as configurations, containers, servers, clouds and DNS) should be under the [GitHub Issues](https://github.com/mudkipme/52poke/issues) of this project.
 - General technology works or issues of 52Poké should be under the GitHub issues of this project.
-- You are welcome to submit issues to this projects if you are not sure where to go :)
+- You are welcome to submit issues to this project if you are not sure where to go :)
 - You are welcome to use any language despite 52Poké itself is Chinese-language.
