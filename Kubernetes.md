@@ -2,7 +2,7 @@ We plan to use Linode Kubernetes Engine for future deployment of 52Poké. Howeve
 
 - Install `nfs-common` to allow using NFS for program files of `52poke-www` and `52poke-forums`.
 
-A terraform `null_resource` with `remote-exec` could be used to automate this process. Prior to this, we need a [small program](https://github.com/mudkipme/lke-ssh-key) to provision LKE Linodes to add SSH keys from Linode account.
+A terraform [`null_resource`](https://github.com/mudkipme/52poke/blob/master/terraform/modules/linodes/lke-nodes-bootstrap.tf) with `remote-exec` could be used to automate this process. Prior to this, we need a [small program](https://github.com/mudkipme/lke-ssh-key) to provision LKE Linodes to add SSH keys from Linode account.
 
 ## Planned Services
 
@@ -24,7 +24,7 @@ A terraform `null_resource` with `remote-exec` could be used to automate this pr
 |nginx-media|mudkip/nginx|1|200m|512Mi|20GB|
 |postgres|postgres|1|100m|256Mi|10GB|
 |mysql|mysql|1|500m|1.5Gi|50GB|
-|mysql-pc|mongodb|1|100m|512Mi|5GB|
+|mysql-pc|mariadb|1|100m|512Mi|5GB|
 |kafka|confluentinc/cp-kafka|1|250m|768Mi|2GB|
 |logstash|logstash:6.8.5|1|250m|512Mi|-|
 |es-mediawiki|elasticsearch:6.8.5|1|500m|1.5Gi|10GB|
