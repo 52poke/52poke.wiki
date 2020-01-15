@@ -2,7 +2,36 @@ We plan to use Linode Kubernetes Engine for future deployment of 52Poké. Howeve
 
 - Install `nfs-common` to allow using NFS for program files of `52poke-www` and `52poke-forums`.
 
-A terraform `null_resource` with `remote-exec` could be used to automate this process. Prior to this, we need a small program to provision LKE Linodes to add SSH keys from Linode account.
+A terraform `null_resource` with `remote-exec` could be used to automate this process. Prior to this, we need a [small program](https://github.com/mudkipme/lke-ssh-key) to provision LKE Linodes to add SSH keys from Linode account.
+
+## Planned Services
+
+|Service|Image|Replicas|CPU|Memory|Volume|
+|-------|-----|--------|---|------|------|
+|52poke-wiki|[mudkip/52poke-wiki](https://github.com/mudkipme/meltan/tree/master/52poke-wiki), [mudkip/poolcounter](https://github.com/mudkipme/meltan/tree/master/poolcounter)|2|1.5|512Mi|-|
+|pokeapi|mudkip/pokeapi|1|100m|512Mi|-|
+|redis-pokeapi|redis|1|100m|128Mi|-|
+|52poke-www|wordpress:php7.2-fpm, nginx|1|100m|256Mi|-|
+|52poke-paradise-legacy|mudkip/52poke-paradise-legacy|1|50m|128Mi|-|
+|52poke-forums-legacy|mudkip/52poke-forums-legacy|1|50m|128Mi|-|
+|redis-52w|redis|1|100m|128Mi|-|
+|52poke-forums|mudkip/nodebb|1|250m|256Mi|-|
+|redis-52poke-forums|redis|1|100m|128Mi|-|
+|memcached|memcached|1|100m|256Mi|-|
+|mongo|mongo|1|100m|256Mi|20GB|
+|klinklang|[mudkip/klinklang](https://github.com/mudkipme/klinklang)|1|100m|256Mi|-|
+|nginx-52w|mudkip/nginx|1|200m|512Mi|10GB|
+|nginx-media|mudkip/nginx|1|200m|512Mi|20GB|
+|postgres|postgres|1|100m|256Mi|10GB|
+|mysql|mysql|1|500m|1.5Gi|50GB|
+|mysql-pc|mongodb|1|100m|512Mi|5GB|
+|kafka|confluentinc/cp-kafka|1|250m|768Mi|2GB|
+|logstash|logstash:6.8.5|1|250m|512Mi|-|
+|es-mediawiki|elasticsearch:6.8.5|1|500m|1.5Gi|10GB|
+|timburr|[mudkip/timburr](https://github.com/mudkipme/timburr)|1|100m|512Mi|-|
+|elk-es|elasticsearch:6.8.5|1|250m|512Mi|5GB|
+|kibana|kibana:6.8.5|1|250m|256Mi|-|
+|zookeeper|zookeeper|1|100m|128Mi|-|
 
 ## Load balancing
 
