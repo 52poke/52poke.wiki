@@ -10,13 +10,11 @@ A terraform [`null_resource`](https://github.com/mudkipme/52poke/blob/master/ter
 |-------|-----|--------|---|------|------|
 |52poke-wiki|[mudkip/52poke-wiki](https://github.com/mudkipme/meltan/tree/master/52poke-wiki), [mudkip/poolcounter](https://github.com/mudkipme/meltan/tree/master/poolcounter)|2|1.5|512Mi|-|
 |pokeapi|mudkip/pokeapi|1|100m|512Mi|-|
-|redis-pokeapi|redis|1|100m|128Mi|-|
+|redis|redis|1|100m|512Mi|-|
 |52poke-www|wordpress:php7.2-fpm, nginx|1|100m|256Mi|-|
 |52poke-paradise-legacy|mudkip/52poke-paradise-legacy|1|50m|128Mi|-|
 |52poke-forums-legacy|mudkip/52poke-forums-legacy|1|50m|128Mi|-|
-|redis-52w|redis|1|100m|128Mi|-|
 |52poke-forums|mudkip/nodebb|1|250m|256Mi|-|
-|redis-52poke-forums|redis|1|100m|128Mi|-|
 |memcached|memcached|1|100m|256Mi|-|
 |mongo|mongo|1|100m|256Mi|20GB|
 |klinklang|[mudkip/klinklang](https://github.com/mudkipme/klinklang)|1|100m|256Mi|-|
