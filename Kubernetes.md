@@ -24,13 +24,17 @@ A terraform [`null_resource`](https://github.com/mudkipme/52poke/blob/master/ter
 |mysql|mysql|1|500m|1.5Gi|50GB|
 |mysql-pc|mariadb|1|100m|512Mi|5GB|
 |kafka|confluentinc/cp-kafka|1|250m|768Mi|2GB|
-|logstash|logstash:6.8.5|1|250m|512Mi|-|
-|es-mediawiki|elasticsearch:6.8.5|1|500m|1.5Gi|10GB|
+|logstash|logstash:7.5.2|1|250m|512Mi|-|
+|es-mediawiki|elasticsearch:6.8.6|1|500m|1.5Gi|10GB|
 |timburr|[mudkip/timburr](https://github.com/mudkipme/timburr)|1|100m|512Mi|-|
-|elk-es|elasticsearch:6.8.5|1|250m|512Mi|5GB|
-|kibana|kibana:6.8.5|1|250m|256Mi|-|
+|elasticsearch-logging|elasticsearch:7.5.2|1|250m|1Gi|5GB|
+|kibana|kibana:7.5.2|1|250m|256Mi|-|
 |zookeeper|zookeeper|1|100m|128Mi|-|
 
 ## Load balancing
 
 Linode NodeBalancer should be ideal for load balancing ingress controller. However it doesn't support PROXY protocol yet (as of Jan 2020). 52Poké Wiki uses client IP (both IPv4 and IPv6) to prevent vandalism. In the meantime, the ingress controller service can be published with NodePort and load balanced with HAProxy.
+
+## Logging
+
+Consider to use [fluentd](https://docs.fluentd.org/v/0.12/articles/kubernetes-fluentd) and elasticsearch.
