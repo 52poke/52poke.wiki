@@ -3,6 +3,7 @@ A example of `mediawiki.revision-create` event:
 ```json
 { 
   "$schema": "/mediawiki/revision/create/1.1.0",
+  "comment": "add comment"
   "database": "52poke_wiki",
   "meta": {
     "domain": "wiki.52poke.com",
@@ -16,6 +17,7 @@ A example of `mediawiki.revision-create` event:
   "page_is_redirect": false,
   "page_namespace": 4,
   "page_title": "神奇宝贝百科:沙盒",
+  "parsedcomment": "add comment",
   "performer": {
     "user_edit_count": 18074,
     "user_groups": [
