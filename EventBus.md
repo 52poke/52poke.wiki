@@ -44,15 +44,6 @@ A example of `mediawiki.revision-create` event:
       "rev_slot_origin_rev_id": 2228591,
       "rev_slot_sha1": "svtjxk0e8d0aw6tagrfxw2i2bczbqbo",
       "rev_slot_size": 1290
-  "rev_minor_edit": false,
-  "rev_parent_id": 2228590,
-  "rev_sha1": "svtjxk0e8d0aw6tagrfxw2i2bczbqbo",
-  "rev_slots": {
-    "main": {
-      "rev_slot_content_model": "wikitext",
-      "rev_slot_origin_rev_id": 2228591,
-      "rev_slot_sha1": "svtjxk0e8d0aw6tagrfxw2i2bczbqbo",
-      "rev_slot_size": 1290
     }
   },
   "rev_timestamp": "2023-09-03T05:34:20Z"
