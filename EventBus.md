@@ -1,4 +1,4 @@
-A example of `mediawiki.revision-create` event:
+An example of `mediawiki.revision-create` event:
 
 ```json
 { 
