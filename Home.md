@@ -6,8 +6,3 @@
 - General technology works or issues of 52Poké should be under the GitHub issues of this project.
 - You are welcome to submit issues to this project if you are not sure where to go :)
 - You are welcome to use any language despite 52Poké itself is Chinese-language.
-
-### Example
-
-- Requesting of install an MediaWiki extension should go to [mudkipme/mediawiki](https://github.com/mudkipme/mediawiki).
-  - However if the extension is built-in, and we only need to configure `LocalSettings.php` to enable it, you can leave it here.
